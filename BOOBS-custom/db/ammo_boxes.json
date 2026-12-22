@@ -1,0 +1,2128 @@
+{
+    "45": [
+        {
+            "BoxId": "45_MATCHFMJ",
+            "BoxType": "Small",
+            "BulletId": "5e81f423763d9f754677bf2e",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_AP",
+            "BoxType": "Small",
+            "BulletId": "5efb0cabfb3e451d70735af5",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_HYDRASHOK",
+            "BoxType": "Small",
+            "BulletId": "5efb0fc6aeb21837e749c801",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_LASERMATCHFMJ",
+            "BoxType": "Small",
+            "BulletId": "5efb0d4f4bc50b58e81710f3",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_RIP",
+            "BoxType": "Small",
+            "BulletId": "5ea2a8e200685063ec28c05a",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_SALCOSARMORY_SALCO_S_ARMORY_1143X23MM_45_APC_4B5F2756",
+            "BoxType": "Small",
+            "BulletId": "6a46b5ec55354e6b4b5f2756",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "45_AISHI_45_ACP_RIP_AP_28F1FD63",
+            "BoxType": "Small",
+            "BulletId": "699aab526ac4f65528f1fd63",
+            "BulletCount": 30
+        }
+    ],
+    "357": [
+        {
+            "BoxId": "357_FMJ",
+            "BoxType": "Small",
+            "BulletId": "62330b3ed4dc74626d570b95",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "357_HP",
+            "BoxType": "Small",
+            "BulletId": "62330bfadc5883093563729b",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "357_JHP",
+            "BoxType": "Small",
+            "BulletId": "62330c18744e5e31df12f516",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "357_SP",
+            "BoxType": "Small",
+            "BulletId": "62330c40bdd19b369e1e53d1",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "357_357_MAGNUM_FMJ_P_B12A8388",
+            "BoxType": "Small",
+            "BulletId": "67670e9615726ef8b12a8388",
+            "BulletCount": 30
+        }
+    ],
+    "7_62x25": [
+        {
+            "BoxId": "7_62x25_FMJ43",
+            "BoxType": "Small",
+            "BulletId": "5735ff5c245977640e39ba7e",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_LRN",
+            "BoxType": "Small",
+            "BulletId": "573601b42459776410737435",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_LRNPC",
+            "BoxType": "Small",
+            "BulletId": "573602322459776445391df1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_P",
+            "BoxType": "Small",
+            "BulletId": "5736026a245977644601dc61",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_PST",
+            "BoxType": "Small",
+            "BulletId": "573603562459776430731618",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_PT",
+            "BoxType": "Small",
+            "BulletId": "573603c924597764442bd9cb",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_AKBS",
+            "BoxType": "Small",
+            "BulletId": "5735fdcd2459776445391d61",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x25_010000ABDF000000762A25FF_762A25FF",
+            "BoxType": "Small",
+            "BulletId": "010000abdf000000762a25ff",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x25_010000ABFF000000762A25FF_762A25FF",
+            "BoxType": "Small",
+            "BulletId": "010000abff000000762a25ff",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x25_WTT_CONTENTBACKPORT_PATRON_762X25TT_TIMBS_99_220DEBD6",
+            "BoxType": "Small",
+            "BulletId": "68c15f77ed3d7df9220debd6",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x25_WTT_CONTENTBACKPORT_PATRON_762X25TT_TIMBS_85_890B5959",
+            "BoxType": "Small",
+            "BulletId": "68c15a033173b556890b5959",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x25_WTT_CONTENTBACKPORT_PATRON_762X25TT_TIMBS_85_18088BD6",
+            "BoxType": "Small",
+            "BulletId": "68c15b4bb30038a118088bd6",
+            "BulletCount": 30
+        }
+    ],
+    "9x18": [
+        {
+            "BoxId": "9x18_BZHT",
+            "BoxType": "Small",
+            "BulletId": "573718ba2459775a75491131",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_P",
+            "BoxType": "Small",
+            "BulletId": "573719762459775a626ccbc1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PSTM",
+            "BoxType": "Small",
+            "BulletId": "57371aab2459775a77142f22",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_RG028",
+            "BoxType": "Small",
+            "BulletId": "573720e02459776143012541",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_SP7",
+            "BoxType": "Small",
+            "BulletId": "57372140245977611f70ee91",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PRSGS",
+            "BoxType": "Small",
+            "BulletId": "57371eb62459776125652ac1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_SP8",
+            "BoxType": "Small",
+            "BulletId": "5737218f245977612125ba51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PBM",
+            "BoxType": "Small",
+            "BulletId": "573719df2459775a626ccbc2",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PPE",
+            "BoxType": "Small",
+            "BulletId": "57371b192459775a9f58a5e0",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PPT",
+            "BoxType": "Small",
+            "BulletId": "57371e4124597760ff7b25f1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PSO",
+            "BoxType": "Small",
+            "BulletId": "57371f8d24597761006c6a81",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PST",
+            "BoxType": "Small",
+            "BulletId": "5737201124597760fc4431f1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PSV",
+            "BoxType": "Small",
+            "BulletId": "5737207f24597760ff7b25f2",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_PSGSPPO",
+            "BoxType": "Small",
+            "BulletId": "57371f2b24597761224311f1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x18_WTT_ARMORY_9X18MM_PM_UNDERWOOD_HT_51E9E9AC",
+            "BoxType": "Small",
+            "BulletId": "68d3f708c61fce2651e9e9ac",
+            "BulletCount": 30
+        }
+    ],
+    "9x19": [
+        {
+            "BoxId": "9x19_PST",
+            "BoxType": "Small",
+            "BulletId": "56d59d3ad2720bdb418b4577",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_RIP",
+            "BoxType": "Small",
+            "BulletId": "5c0d56a986f774449d5de529",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_GT",
+            "BoxType": "Small",
+            "BulletId": "5c3df7d588a4501f290594e5",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_PBP",
+            "BoxType": "Small",
+            "BulletId": "5efb0da7a29a85116f6ea05f",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_CCI",
+            "BoxType": "Small",
+            "BulletId": "5a3c16fe86f77452b62de32a",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_QUAKEMAKER",
+            "BoxType": "Small",
+            "BulletId": "5efb0e16aeb21837e749c7ff",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_PSO",
+            "BoxType": "Small",
+            "BulletId": "58864a4f2459770fcc257101",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_AP63",
+            "BoxType": "Small",
+            "BulletId": "5c925fa22e221601da359b7b",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_M882",
+            "BoxType": "Small",
+            "BulletId": "64b7bbb74b75259c590fa897",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "9x19_010000000ACB000000009A19_00009A19",
+            "BoxType": "Small",
+            "BulletId": "010000000acb000000009a19",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_010000FAFAFA000000009A19_00009A19",
+            "BoxType": "Small",
+            "BulletId": "010000fafafa000000009a19",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_010000FAFFFA000000009A19_00009A19",
+            "BoxType": "Small",
+            "BulletId": "010000fafffa000000009a19",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_AISHI_9X19MM_RIP_AP_B769C4A3",
+            "BoxType": "Small",
+            "BulletId": "699aae8c9b6a4ab2b769c4a3",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_9X19MM_HORNADY_CRITICAL_DEFENSE_FTX_7F2C1281",
+            "BoxType": "Small",
+            "BulletId": "675f634ff132d4b47f2c1281",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_9X19MM_FEDERAL_HST_28139B80",
+            "BoxType": "Small",
+            "BulletId": "6760722b169af95328139b80",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_9X19MM_SOFT_POINT_SP_723D69E7",
+            "BoxType": "Small",
+            "BulletId": "6760a728fa36a05e723d69e7",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x19_9X19MM_TULA_67B22293",
+            "BoxType": "Small",
+            "BulletId": "67606fd205e98fee67b22293",
+            "BulletCount": 30
+        }
+    ],
+    "9x21": [
+        {
+            "BoxId": "9x21_P",
+            "BoxType": "Small",
+            "BulletId": "5a26abfac4a28232980eabff",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_PE",
+            "BoxType": "Small",
+            "BulletId": "5a26ac06c4a282000c5a90a8",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_BT",
+            "BoxType": "Small",
+            "BulletId": "5a26ac0ec4a28200741e1e18",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_PS",
+            "BoxType": "Small",
+            "BulletId": "5a269f97c4a282000b151807",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_7N42",
+            "BoxType": "Small",
+            "BulletId": "6576f4708ca9c4381d16cd9d",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_7U4",
+            "BoxType": "Small",
+            "BulletId": "6576f93989f0062e741ba952",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "9x21_AISHI_9X21MM_7N31_AP_D558C083",
+            "BoxType": "Small",
+            "BulletId": "699b42cc85f85eadd558c083",
+            "BulletCount": 30
+        }
+    ],
+    "4_6x30": [
+        {
+            "BoxId": "4_6x30_ACTION",
+            "BoxType": "Small",
+            "BulletId": "5ba26812d4351e003201fef1",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "4_6x30_AP",
+            "BoxType": "Small",
+            "BulletId": "5ba26835d4351e0035628ff5",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "4_6x30_FMJ",
+            "BoxType": "Small",
+            "BulletId": "5ba2678ad4351e44f824b344",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "4_6x30_SUBSONIC",
+            "BoxType": "Small",
+            "BulletId": "5ba26844d4351e00334c9475",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "4_6x30_JSP",
+            "BoxType": "Small",
+            "BulletId": "64b6979341772715af0f9c39",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "4_6x30_AISHI_4_6X30MM_DM11_C84227D8",
+            "BoxType": "Small",
+            "BulletId": "6a30ec62eb1babffc84227d8",
+            "BulletCount": 30
+        }
+    ],
+    "5_7x28": [
+        {
+            "BoxId": "5_7x28_L191",
+            "BoxType": "Small",
+            "BulletId": "5cc80f53e4a949000e1ea4f8",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_R37F",
+            "BoxType": "Small",
+            "BulletId": "5cc86832d7f00c000d3a6e6c",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_R37X",
+            "BoxType": "Small",
+            "BulletId": "5cc86840d7f00c002412c56c",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_SB193",
+            "BoxType": "Small",
+            "BulletId": "5cc80f67e4a949035e43bbba",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_SS190",
+            "BoxType": "Small",
+            "BulletId": "5cc80f38e4a949001152b560",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_SS197SR",
+            "BoxType": "Small",
+            "BulletId": "5cc80f8fe4a949033b0224a2",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_SS198LF",
+            "BoxType": "Small",
+            "BulletId": "5cc80f79e4a949033c7343b2",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "5_7x28_AISHI_5_7X28MM_ELITE_AMMUNITION_T6B_A4843695",
+            "BoxType": "Small",
+            "BulletId": "bf758ead73d35346a4843695",
+            "BulletCount": 30
+        }
+    ],
+    "5_45x39": [
+        {
+            "BoxId": "5_45x39_PS",
+            "BoxType": "Medium",
+            "BulletId": "56dff3afd2720bba668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_BS",
+            "BoxType": "Medium",
+            "BulletId": "56dff026d2720bb8668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "56dff0bed2720bb0668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_PP",
+            "BoxType": "Medium",
+            "BulletId": "56dff2ced2720bb4668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_PRS",
+            "BoxType": "Medium",
+            "BulletId": "56dff338d2720bbd668b4569",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_BP",
+            "BoxType": "Medium",
+            "BulletId": "56dfef82d2720bbd668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_T",
+            "BoxType": "Medium",
+            "BulletId": "56dff4a2d2720bbd668b456a",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_US",
+            "BoxType": "Medium",
+            "BulletId": "56dff4ecd2720b5f5a8b4568",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_SP",
+            "BoxType": "Medium",
+            "BulletId": "56dff421d2720b5f5a8b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_BT",
+            "BoxType": "Medium",
+            "BulletId": "56dff061d2720bb5668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_HP",
+            "BoxType": "Medium",
+            "BulletId": "56dff216d2720bbd668b4568",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_IGOLNIK",
+            "BoxType": "Medium",
+            "BulletId": "5c0d5e4486f77478390952fe",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_7N40",
+            "BoxType": "Medium",
+            "BulletId": "61962b617c6c7b169525f168",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_45x39_SALCOSARMORY_SALCO_S_ARMORY_5_45X39MM_7N39M_2CDA1007",
+            "BoxType": "Medium",
+            "BulletId": "6a46b4e970caf2c92cda1007",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "5_45x39_MAKESHOTGUNSGREATAGAIN_5_45X39MM_SVALKA_ANTI_EC79E509",
+            "BoxType": "Medium",
+            "BulletId": "6995e5f38ebb130aec79e509",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "5_45x39_AISHI_5_45X39MM_7N24M_96B93476",
+            "BoxType": "Medium",
+            "BulletId": "6a30ed97ce95057496b93476",
+            "BulletCount": 40
+        }
+    ],
+    "5_56x45": [
+        {
+            "BoxId": "5_56x45_M855",
+            "BoxType": "Medium",
+            "BulletId": "54527a984bdc2d4e668b4567",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_SSAAP",
+            "BoxType": "Medium",
+            "BulletId": "601949593ae8f707c4608daa",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "5_56x45_WARMAGEDDON",
+            "BoxType": "Medium",
+            "BulletId": "5c0d5ae286f7741e46554302",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "59e6920f86f77411d82aa167",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_HP",
+            "BoxType": "Medium",
+            "BulletId": "59e6927d86f77411da468256",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_M855A1",
+            "BoxType": "Medium",
+            "BulletId": "54527ac44bdc2d36668b4567",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "5_56x45_M856",
+            "BoxType": "Medium",
+            "BulletId": "59e68f6f86f7746c9f75e846",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_M856A1",
+            "BoxType": "Medium",
+            "BulletId": "59e6906286f7746c9f75e847",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_M995",
+            "BoxType": "Medium",
+            "BulletId": "59e690b686f7746c9f75e848",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "5_56x45_MK255MOD0",
+            "BoxType": "Medium",
+            "BulletId": "59e6918f86f7746c9f75e849",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_MK318MOD0",
+            "BoxType": "Medium",
+            "BulletId": "60194943740c5d77f6705eea",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "5_56x45_SALCOSARMORY_SALCO_S_ARMORY_5_56X45MM_M995A1_53778F95",
+            "BoxType": "Medium",
+            "BulletId": "6a46b4fef14c448553778f95",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "5_56x45_010000000ACB000000556A45_00556A45",
+            "BoxType": "Medium",
+            "BulletId": "010000000acb000000556a45",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "5_56x45_AISHI_5_56X45MM_NAMMO_AP4_FA85120F",
+            "BoxType": "Medium",
+            "BulletId": "692dc61870449aedfa85120f",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "5_56x45_TGC_NG_6X38MM_ARC_CA420A2F",
+            "BoxType": "Medium",
+            "BulletId": "672e2e75195420ccca420a2f",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "5_56x45_5_56X45MM_POLYMER_CASE_0ADBDB51",
+            "BoxType": "Medium",
+            "BulletId": "67689886d281a6080adbdb51",
+            "BulletCount": 40
+        }
+    ],
+    "300blk": [
+        {
+            "BoxId": "300blk_AP",
+            "BoxType": "Medium",
+            "BulletId": "5fd20ff893a8961fc660a954",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "5fbe3ffdf8b6a877a729ea82",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_M62",
+            "BoxType": "Medium",
+            "BulletId": "619636be6db0f2477964e710",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_VMAX",
+            "BoxType": "Medium",
+            "BulletId": "6196364158ef8c428c287d9f",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_WHISPER",
+            "BoxType": "Medium",
+            "BulletId": "6196365d58ef8c428c287da1",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_CBJ",
+            "BoxType": "Medium",
+            "BulletId": "64b8725c4b75259c590fa899",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "300blk_SALCOSARMORY_SALCO_S_ARMORY_7_62X35MM_300_BL_560843EF",
+            "BoxType": "Medium",
+            "BulletId": "6a46a98a99b1351b560843ef",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "300blk_AISHI_300_BLACKOUT_BARNES_VOR_TX_65B7E866",
+            "BoxType": "Medium",
+            "BulletId": "699b6b88be849a7f65b7e866",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "300blk_300_BLACKOUT_TAC_TX_5BB0D14B",
+            "BoxType": "Medium",
+            "BulletId": "6761690ac456a89d5bb0d14b",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "300blk_300_BLACKOUT_TCX_EE0E73F2",
+            "BoxType": "Medium",
+            "BulletId": "6761830c70f9c039ee0e73f2",
+            "BulletCount": 40
+        }
+    ],
+    "7_62x39": [
+        {
+            "BoxId": "7_62x39_PS",
+            "BoxType": "Medium",
+            "BulletId": "5656d7c34bdc2d9d198b4587",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_MAIAP",
+            "BoxType": "Medium",
+            "BulletId": "601aa3d2b2bcb34913271e6d",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x39_T45M",
+            "BoxType": "Medium",
+            "BulletId": "59e4cf5286f7741778269d8a",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_US",
+            "BoxType": "Medium",
+            "BulletId": "59e4d24686f7741776641ac7",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_BP",
+            "BoxType": "Medium",
+            "BulletId": "59e0d99486f7744a32234762",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "64b7af5a8532cf95ee0a0dbd",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_SP",
+            "BoxType": "Medium",
+            "BulletId": "64b7af734b75259c590fa895",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_PP",
+            "BoxType": "Medium",
+            "BulletId": "64b7af434b75259c590fa893",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_HP",
+            "BoxType": "Medium",
+            "BulletId": "59e4d3d286f774176a36250a",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "7_62x39_SALCOSARMORY_SALCO_S_ARMORY_7_62X39MM_7N23M_A7BB9F5D",
+            "BoxType": "Medium",
+            "BulletId": "6a46b5d55aa43208a7bb9f5d",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x39_AISHI_7_62X39MM_7N26_BS_558EE5BC",
+            "BoxType": "Medium",
+            "BulletId": "6931b6a2161edf5b558ee5bc",
+            "BulletCount": 40
+        }
+    ],
+    "7_62x51": [
+        {
+            "BoxId": "7_62x51_M993",
+            "BoxType": "Medium",
+            "BulletId": "5efb0c1bd79ff02a1f5e68d9",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "7_62x51_M61",
+            "BoxType": "Medium",
+            "BulletId": "5a6086ea4f39f99cd479502f",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "7_62x51_M80",
+            "BoxType": "Medium",
+            "BulletId": "58dd3ad986f77403051cba8f",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x51_ULTRANOSLER",
+            "BoxType": "Medium",
+            "BulletId": "5e023e88277cce2b522ff2b1",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x51_TCWSP",
+            "BoxType": "Medium",
+            "BulletId": "5e023e6e34d52a55c3304f71",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x51_M62",
+            "BoxType": "Medium",
+            "BulletId": "5a608bf24f39f98ffc77720e",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x51_BCPFMJ",
+            "BoxType": "Medium",
+            "BulletId": "5e023e53d4353e3302577c4c",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "7_62x51_M80A1",
+            "BoxType": "Medium",
+            "BulletId": "6768c25aa7b238f14a08d3f6",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "7_62x51_010000AAA198000000762A51_00762A51",
+            "BoxType": "Medium",
+            "BulletId": "010000aaa198000000762a51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x51_010000EEEEEE000000762A51_00762A51",
+            "BoxType": "Medium",
+            "BulletId": "010000eeeeee000000762a51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x51_010000AAA948000000762A51_00762A51",
+            "BoxType": "Medium",
+            "BulletId": "010000aaa948000000762a51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x51_010000DADADB000000762A51_00762A51",
+            "BoxType": "Medium",
+            "BulletId": "010000dadadb000000762a51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x51_AISHI_7_62X51MM_M948_SLAP_E9A2386B",
+            "BoxType": "Medium",
+            "BulletId": "692e3991aeebb57de9a2386b",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "7_62x51_7_62X51MM_M118LR_MATCH_4A55C205",
+            "BoxType": "Medium",
+            "BulletId": "67683cf96dd721014a55c205",
+            "BulletCount": 30
+        }
+    ],
+    "7_62x54R": [
+        {
+            "BoxId": "7_62x54R_SNB",
+            "BoxType": "Large",
+            "BulletId": "560d61e84bdc2da74d8b4571",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_BSGS",
+            "BoxType": "Large",
+            "BulletId": "5e023d48186a883be655e551",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_BT",
+            "BoxType": "Large",
+            "BulletId": "5e023d34e8a400319a28ed44",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_T46M",
+            "BoxType": "Large",
+            "BulletId": "5e023cf8186a883be655e54f",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_LPS",
+            "BoxType": "Large",
+            "BulletId": "5887431f2459777e1612938f",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_PS",
+            "BoxType": "Large",
+            "BulletId": "59e77a2386f7742ee578960a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_FMJ",
+            "BoxType": "Large",
+            "BulletId": "64b8f7968532cf95ee0a0dbf",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_HPBT",
+            "BoxType": "Large",
+            "BulletId": "64b8f7c241772715af0f9c3d",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "7_62x54R_SPBT",
+            "BoxType": "Large",
+            "BulletId": "64b8f7b5389d7ffd620ccba2",
+            "BulletCount": 20
+        }
+    ],
+    "338lapua": [
+        {
+            "BoxId": "338lapua_AP",
+            "BoxType": "Lapua",
+            "BulletId": "5fc382a9d724d907e2077dab",
+            "BulletCount": 15
+        },
+        {
+            "BoxId": "338lapua_UCW",
+            "BoxType": "Lapua",
+            "BulletId": "5fc382c1016cce60e8341b20",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338lapua_TACX",
+            "BoxType": "Lapua",
+            "BulletId": "5fc382b6d6fa9c00c571bbc3",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338lapua_FMJ",
+            "BoxType": "Lapua",
+            "BulletId": "5fc275cf85fd526b824a571a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338lapua_EUKYREECOT_338_LAPUA_MAGNUM_RIP_E0CE85E9",
+            "BoxType": "Large",
+            "BulletId": "68561ab84857b945e0ce85e9",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338lapua_EUKYREECOT_338_LAPUA_MAGNUM_RAUFOSS_20AE5A2A",
+            "BoxType": "Large",
+            "BulletId": "6859749fb61f50b920ae5a2a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338lapua_338_LAPUA_MAGNUM_SP_05B8A911",
+            "BoxType": "Large",
+            "BulletId": "6767352b148c068905b8a911",
+            "BulletCount": 20
+        }
+    ],
+    "9x39": [
+        {
+            "BoxId": "9x39_BP",
+            "BoxType": "Medium",
+            "BulletId": "5c0d688c86f77413ae3407b2",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "9x39_SPP",
+            "BoxType": "Medium",
+            "BulletId": "5c0d668f86f7747ccb7f13b2",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "9x39_SP5",
+            "BoxType": "Medium",
+            "BulletId": "57a0dfb82459774d3078b56c",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "9x39_PAB9",
+            "BoxType": "Medium",
+            "BulletId": "61962d879bb3d20b0946d385",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "9x39_SP6",
+            "BoxType": "Medium",
+            "BulletId": "57a0e5022459774d1673f889",
+            "BulletCount": 45
+        },
+        {
+            "BoxId": "9x39_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "6576f96220d53a5b8f3e395e",
+            "BulletCount": 45
+        }
+    ],
+    "366tkm": [
+        {
+            "BoxId": "366tkm_EKO",
+            "BoxType": "Medium",
+            "BulletId": "59e655cb86f77411dc52a77b",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "366tkm_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "59e6542b86f77411dc52a77a",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "366tkm_GEKSA",
+            "BoxType": "Medium",
+            "BulletId": "59e6658b86f77411d949b250",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "366tkm_AP",
+            "BoxType": "Medium",
+            "BulletId": "5f0596629e22f464da6bbdd9",
+            "BulletCount": 40
+        }
+    ],
+    "12_7x55": [
+        {
+            "BoxId": "12_7x55_PS12B",
+            "BoxType": "Large",
+            "BulletId": "5cadf6eeae921500134b2799",
+            "BulletCount": 18
+        },
+        {
+            "BoxId": "12_7x55_PS12",
+            "BoxType": "Large",
+            "BulletId": "5cadf6ddae9215051e1c23b2",
+            "BulletCount": 18
+        },
+        {
+            "BoxId": "12_7x55_PS12A",
+            "BoxType": "Large",
+            "BulletId": "5cadf6e5ae921500113bb973",
+            "BulletCount": 18
+        }
+    ],
+    "12x70": [
+        {
+            "BoxId": "12x70_RIPSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5c0d591486f7744c505b416f",
+            "BulletCount": 15
+        },
+        {
+            "BoxId": "12x70_AP20SLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68a8a4b9360b6c0d54e2",
+            "BulletCount": 15
+        },
+        {
+            "BoxId": "12x70_7BUCK",
+            "BoxType": "Shell",
+            "BulletId": "560d5e524bdc2d25448b4571",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_525BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6772a4b936088465b17c",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_65BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e67fba4b9361bc73bc779",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_MAGNUMBUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6806a4b936088465b17e",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_SABOTSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68dea4b9361bcc29e659",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_FLECHETTE",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6911a4b9361bd5780d52",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_LEADSLUG",
+            "BoxType": "Shell",
+            "BulletId": "58820d1224597753c90aeb13",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_50BMGSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68c4a4b9361b93413f79",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_FTXSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68e6a4b9361c140bcfe0",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_GRIZZLYSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6869a4b9361c140bcfde",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_COPPERSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68b3a4b9361bca7e50b5",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_POLEVA3SLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6891a4b9361bd473feea",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_POLEVA6SLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e689ca4b9361bc8618956",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_SUPERFORMANCESLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e68d1a4b93622fe60e845",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_PIRANHA",
+            "BoxType": "Shell",
+            "BulletId": "64b8ee384b75259c590fa89b",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_FLASHSLUG",
+            "BoxType": "Shell",
+            "BulletId": "010000000faf000000012a70",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_LESSLETHALRUBBER",
+            "BoxType": "Shell",
+            "BulletId": "0100000bbbbb000000012a70",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "12x70_010000000EFB000000012A70_00012A70",
+            "BoxType": "Shell",
+            "BulletId": "010000000efb000000012a70",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_ARMOR_PIERCING__77E619B1",
+            "BoxType": "Shell",
+            "BulletId": "69111d386d6226b577e619b1",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_7MM_BUCKSHOT_BR_A4D62F3C",
+            "BoxType": "Shell",
+            "BulletId": "6911202ab8757755a4d62f3c",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_HELLFIRE_HYBRID_313F5921",
+            "BoxType": "Shell",
+            "BulletId": "698924bf6dcd41ac313f5921",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_FLECHETTE_KINGH_6F0F310A",
+            "BoxType": "Shell",
+            "BulletId": "69111e8fab39296e6f0f310a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_FRAG_12_65F4DCF3",
+            "BoxType": "Shell",
+            "BulletId": "699358094978fa2d65f4dcf3",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_MAGNUM_EXPRESS__6BD0745C",
+            "BoxType": "Shell",
+            "BulletId": "69111bf76c4be2b06bd0745c",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "12x70_MAKESHOTGUNSGREATAGAIN_12_70_WINCHESTER_SUPE_8CE6E1AA",
+            "BoxType": "Shell",
+            "BulletId": "6911031c1e9fa1008ce6e1aa",
+            "BulletCount": 20
+        }
+    ],
+    "410": [
+        {
+            "BoxId": "410_65_BIRDSHOT",
+            "BoxType": "Shell",
+            "BulletId": "ccec315b9227caf97592e926",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "410_76_BIRDSHOT",
+            "BoxType": "Shell",
+            "BulletId": "3ed19bd544854f098ce5c2bb",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "410_MAKESHOTGUNSGREATAGAIN_410_76_000_BUCKSHOT_9D477D5B",
+            "BoxType": "Shell",
+            "BulletId": "36d2e4ec1ac64ab19d477d5b",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "410_MAKESHOTGUNSGREATAGAIN_410_76_LEAD_SLUG_816FD104",
+            "BoxType": "Shell",
+            "BulletId": "6aea74e19d394c03816fd104",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "410_MAKESHOTGUNSGREATAGAIN_410_65_000_BUCKSHOT_EE2697B2",
+            "BoxType": "Shell",
+            "BulletId": "225fd87e0b4eadfdee2697b2",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "410_MAKESHOTGUNSGREATAGAIN_410_65_LEAD_SLUG_1CF0EBE7",
+            "BoxType": "Shell",
+            "BulletId": "85a2114be976cd2e1cf0ebe7",
+            "BulletCount": 20
+        }
+    ],
+    "20x70": [
+        {
+            "BoxId": "20x70_75BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5a38ebd9c4a282000d722a5b",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_56BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e695fa4b936359b35d852",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_62BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e69b9a4b9361bc8618958",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_73BUCK",
+            "BoxType": "Shell",
+            "BulletId": "5d6e69c7a4b9360b6c0d54e4",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_DEVASTATORSLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6a5fa4b93614ec501745",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_POLEVA3SLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6a53a4b9361bd473feec",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_POLEVA6SLUG",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6a42a4b9364f07165f52",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_STAR",
+            "BoxType": "Shell",
+            "BulletId": "5d6e6a05a4b93618084f58d0",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_TSSSLUG",
+            "BoxType": "Shell",
+            "BulletId": "660137d8481cc6907a0c5cda",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_DANGEROUSGAMESLUG",
+            "BoxType": "Shell",
+            "BulletId": "660137ef76c1b56143052be8",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "20x70_FLECHETTE",
+            "BoxType": "Shell",
+            "BulletId": "6601380580e77cfd080e3418",
+            "BulletCount": 30
+        }
+    ],
+    "23x75": [
+        {
+            "BoxId": "23x75_BARRIKADASLUG",
+            "BoxType": "Shell",
+            "BulletId": "5e85aa1a988a8701445df1f5",
+            "BulletCount": 10
+        },
+        {
+            "BoxId": "23x75_SHRAP10",
+            "BoxType": "Shell",
+            "BulletId": "5e85a9a6eacf8c039e4e2ac1",
+            "BulletCount": 8
+        },
+        {
+            "BoxId": "23x75_SHRAP25",
+            "BoxType": "Shell",
+            "BulletId": "5f647f31b6238e5dd066e196",
+            "BulletCount": 8
+        },
+        {
+            "BoxId": "23x75_FLASH",
+            "BoxType": "Shell",
+            "BulletId": "5e85a9f4add9fe03027d9bf1",
+            "BulletCount": 10
+        }
+    ],
+    "6_8x51": [
+        {
+            "BoxId": "6_8x51_HYBRID",
+            "BoxType": "Medium",
+            "BulletId": "6529243824cbe3c74a05e5c1",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "6_8x51_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "6529302b8c26af6326029fb7",
+            "BulletCount": 50
+        },
+        {
+            "BoxId": "6_8x51_SALCOSARMORY_SALCO_S_ARMORY_6_8X51MM_BLUTADL_6974FF63",
+            "BoxType": "Medium",
+            "BulletId": "6a46a967bae4cc4c6974ff63",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6_8x51_010000EEEEEE000000068A51_00068A51",
+            "BoxType": "Medium",
+            "BulletId": "010000eeeeee000000068a51",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6_8x51_AISHI_6_8X51MM_SIG_XM1184_AP_69F616B6",
+            "BoxType": "Medium",
+            "BulletId": "699b54a97d3c1c9f69f616b6",
+            "BulletCount": 40
+        }
+    ],
+    "50ae": [
+        {
+            "BoxId": "50ae_FMJ",
+            "BoxType": "Medium",
+            "BulletId": "668fe62ac62660a5d8071446",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "50ae_JHP",
+            "BoxType": "Medium",
+            "BulletId": "66a0d1c87d0d369e270bb9de",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "50ae_COPPERSOLID",
+            "BoxType": "Medium",
+            "BulletId": "66a0d1e0ed648d72fe064d06",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "50ae_HAWK",
+            "BoxType": "Medium",
+            "BulletId": "66a0d1f88486c69fce00fdf6",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "50ae_WTT_CONTENTBACKPORT_PATRON_127X33_FMJ_B_7A095AEE",
+            "BoxType": "Small",
+            "BulletId": "6a60f36fb3d057447a095aee",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "50ae_50_AE_AP_A0669C46",
+            "BoxType": "Medium",
+            "BulletId": "fc4a9f63b7be246fa0669c46",
+            "BulletCount": 30
+        }
+    ],
+    "50bmg": [
+        {
+            "BoxId": "50bmg_HP",
+            "BoxType": "Lapua",
+            "BulletId": "67d41936f378a36c4706eeb9",
+            "BulletCount": 25
+        },
+        {
+            "BoxId": "50bmg_M21",
+            "BoxType": "Lapua",
+            "BulletId": "67dc212493ce32834b0fa446",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_M33",
+            "BoxType": "Lapua",
+            "BulletId": "67dc255ee3028a8b120efc48",
+            "BulletCount": 15
+        },
+        {
+            "BoxId": "50bmg_M903",
+            "BoxType": "Lapua",
+            "BulletId": "67dc2648ba5b79876906a166",
+            "BulletCount": 10
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_M1_INCENDIARY_88000001",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000001",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_M2_AP_88000002",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000002",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_M8_API_88000003",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000003",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_M20_APIT_88000004",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000004",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_M48_88000005",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000005",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50bmg_WTT_ARMORY_50_BMG_MK_211_MOD_0_RAUFOSS_88000006",
+            "BoxType": "Large",
+            "BulletId": "687daf1f7353335188000006",
+            "BulletCount": 20
+        }
+    ],
+    "Disk": [
+        {
+            "BoxId": "Disk",
+            "BoxType": "Large",
+            "BulletId": "6601546f86889319850bd566",
+            "BulletCount": 100
+        }
+    ],
+    "127x108": [
+        {
+            "BoxId": "127x108_PATRON_127X108_10373BE1",
+            "BoxType": "Large",
+            "BulletId": "5cde8864d7f00c0010373be1",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "127x108_PATRON_127X108_BZT_091993CA",
+            "BoxType": "Large",
+            "BulletId": "5d2f2ab648f03550091993ca",
+            "BulletCount": 20
+        }
+    ],
+    "22lr": [
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_A940F8BA",
+            "BoxType": "Small",
+            "BulletId": "694c796b42ae52a1a940f8ba",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_PPT_GZH_C140F8DF",
+            "BoxType": "Small",
+            "BulletId": "69504d179eec4a16c140f8df",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_1D40F8D7",
+            "BoxType": "Small",
+            "BulletId": "694ef9c8bc499b141d40f8d7",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_1B1D0441",
+            "BoxType": "Small",
+            "BulletId": "42fb193ffb1315101b1d0441",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_A9C47542",
+            "BoxType": "Small",
+            "BulletId": "2b6a06054693ed3fa9c47542",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_1C8265BA",
+            "BoxType": "Small",
+            "BulletId": "b972903f30708cd41c8265ba",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "22lr_SPT_22LR_PATRON_9X18PM_P_GZH_8AA07B2D",
+            "BoxType": "Small",
+            "BulletId": "e8e8cdc108d343708aa07b2d",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "6mm_BB",
+            "BoxType": "Small",
+            "BulletId": "6241c316234b593b5676b637",
+            "BulletCount": 60
+        },
+        {
+            "BoxId": "22lr_12shot",
+            "BoxType": "Small",
+            "BulletId": "694efa39da82e820e540f8da",
+            "BulletCount": 60
+        }
+    ],
+    "45colt": [
+        {
+            "BoxId": "45colt_PATRON_1143X33MMR_LEAD_BDE17F8A",
+            "BoxType": "Small",
+            "BulletId": "65f3e7fa6d952338bde17f8a",
+            "BulletCount": 20
+        }
+    ],
+    "762x67mmB_WA2000": [
+        {
+            "BoxId": "762x67mmB_WA2000_WA2000_PATRON_762X67MMB_FMJ_900B84DA",
+            "BoxType": "Large",
+            "BulletId": "6787af9b370beb59900b84da",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "762x67mmB_WA2000_WA2000_PATRON_762X67MMB_HP_6DF718D2",
+            "BoxType": "Large",
+            "BulletId": "6798b895f3d82ede6df718d2",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "762x67mmB_WA2000_WA2000_PATRON_762X67MMB_T_25A09157",
+            "BoxType": "Large",
+            "BulletId": "6798b890fa41a7cc25a09157",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "762x67mmB_WA2000_WA2000_PATRON_762X67MMB_AP_C315DAAC",
+            "BoxType": "Large",
+            "BulletId": "6798b89bdf2a24b0c315daac",
+            "BulletCount": 20
+        }
+    ],
+    "6arc": [
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_BTHP_BB32D394",
+            "BoxType": "Medium",
+            "BulletId": "6a4a562f95e30777bb32d394",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_FMJ_6332D397",
+            "BoxType": "Medium",
+            "BulletId": "6a4aa0becc1b3dad6332d397",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_ELD_VT_V_MATCH_B432D39A",
+            "BoxType": "Medium",
+            "BulletId": "6a4aa148df2222d1b432d39a",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_ELD_X_PRECISION_HUNTER_DE32D39C",
+            "BoxType": "Medium",
+            "BulletId": "6a4aa16780b78859de32d39c",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_106_GR_TAP_BARRIER_BLIND_0332D39D",
+            "BoxType": "Medium",
+            "BulletId": "6a4aac5a1b78b2520332d39d",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_80_GR_TAP_URBAN_E632D39F",
+            "BoxType": "Medium",
+            "BulletId": "6a4aaccd31d44e07e632d39f",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_105_GR_OTM_A_OPEN_TIP_MATCH_BB32D3A1",
+            "BoxType": "Medium",
+            "BulletId": "6a4aad1cf9186952bb32d3a1",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_90_GR_TAP_PATROL_7632D3A3",
+            "BoxType": "Medium",
+            "BulletId": "6a4aad88b3e2fa817632d3a3",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "6arc_JSOC_6MM_ARC_106_GR_A_TIP_MATCH_C132D3A5",
+            "BoxType": "Medium",
+            "BulletId": "6a4aadf64d18388dc132d3a5",
+            "BulletCount": 40
+        }
+    ],
+    "700nitro": [
+        {
+            "BoxId": "700nitro_MAKESHOTGUNSGREATAGAIN_700_NITRO_EXPRESS_FMJ_9791742E",
+            "BoxType": "Large",
+            "BulletId": "6910e1cbbd20f63a9791742e",
+            "BulletCount": 10
+        },
+        {
+            "BoxId": "700nitro_MAKESHOTGUNSGREATAGAIN_700_NITRO_EXPRESS_SP__DB00BFB8",
+            "BoxType": "Large",
+            "BulletId": "25c870f3b572c2f2db00bfb8",
+            "BulletCount": 10
+        },
+        {
+            "BoxId": "700nitro_MAKESHOTGUNSGREATAGAIN_700_NITRO_EXPRESS_AP__792B3D35",
+            "BoxType": "Large",
+            "BulletId": "2469576cb545e234792b3d35",
+            "BulletCount": 10
+        },
+        {
+            "BoxId": "700nitro_MAKESHOTGUNSGREATAGAIN_700_NITRO_EXPRESS_BUC_4506F30E",
+            "BoxType": "Large",
+            "BulletId": "dcbc76154efbfbc64506f30e",
+            "BulletCount": 10
+        }
+    ],
+    "792x57": [
+        {
+            "BoxId": "792x57_WTT_ARMORY_7_92X57MM_RLA_FMJ_FF460A37",
+            "BoxType": "Medium",
+            "BulletId": "66d0c1319aba7b6bff460a37",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "792x57_WTT_ARMORY_7_92X57MM_RLA_SP_14DDE097",
+            "BoxType": "Medium",
+            "BulletId": "682e8c4bc098b59f14dde097",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "792x57_WTT_ARMORY_7_92X57MM_FMJ_SURPLUS_E64677A3",
+            "BoxType": "Medium",
+            "BulletId": "6861847dfd5210a3e64677a3",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "792x57_ECO_WW2_PACK_7_92X57MM_MAUSER_FMJ_ACA1DAAC",
+            "BoxType": "Medium",
+            "BulletId": "6a0cf4b799dfd9edaca1daac",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "792x57_ECO_WW2_PACK_7_92X57MM_MAUSER_SMK_L_SPUR_RED_ACA1DAAE",
+            "BoxType": "Medium",
+            "BulletId": "6a0cf4b799dfd9edaca1daae",
+            "BulletCount": 40
+        }
+    ],
+    "300winmag": [
+        {
+            "BoxId": "300winmag_WTT_ARMORY_300_WINCHESTER_MAGNUM_FMJ_7CF14FAE",
+            "BoxType": "Large",
+            "BulletId": "684e2ded3b64f7187cf14fae",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "300winmag_WTT_ARMORY_300_WINCHESTER_MAGNUM_AP_2BFAB35C",
+            "BoxType": "Large",
+            "BulletId": "684e2de88bb7e9f52bfab35c",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "300winmag_WTT_ARMORY_300_WINCHESTER_MAGNUM_HP_0B7B83FE",
+            "BoxType": "Large",
+            "BulletId": "684e2de4c90977ea0b7b83fe",
+            "BulletCount": 20
+        }
+    ],
+    "338norma": [
+        {
+            "BoxId": "338norma_WTT_ARMORY_338_NORMA_MAGNUM_GOLDEN_TARGET_HP_D4C757FC",
+            "BoxType": "Large",
+            "BulletId": "c556f40e464c7f09d4c757fc",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "338norma_WTT_ARMORY_338_NORMA_MAGNUM_SIERRA_MATCHKING_9EEEF33E",
+            "BoxType": "Large",
+            "BulletId": "ea4cdb6fc3dd4f799eeef33e",
+            "BulletCount": 20
+        }
+    ],
+    "408cheytac": [
+        {
+            "BoxId": "408cheytac_WTT_ARMORY_408_CHEYENNE_TACTICAL_FMJ_F4A87894",
+            "BoxType": "Large",
+            "BulletId": "68fd537f2965f74cf4a87894",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "408cheytac_WTT_ARMORY_408_CHEYENNE_TACTICAL_AP_F8586C51",
+            "BoxType": "Large",
+            "BulletId": "68fd53b6087e82ccf8586c51",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "408cheytac_WTT_ARMORY_408_CHEYENNE_TACTICAL_DTM_MATCH_B21F25B9",
+            "BoxType": "Large",
+            "BulletId": "68fd53be7254b4b0b21f25b9",
+            "BulletCount": 20
+        }
+    ],
+    "44mag": [
+        {
+            "BoxId": "44mag_WTT_ARMORY_44_MAGNUM_FMJ_AB0D9A64",
+            "BoxType": "Small",
+            "BulletId": "6941ef6424ad69dcab0d9a64",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "44mag_WTT_ARMORY_44_MAGNUM_JHP_AB0D9A6D",
+            "BoxType": "Small",
+            "BulletId": "6941ef6424ad69dcab0d9a6d",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "44mag_WTT_ARMORY_44_MAGNUM_SOFT_POINT_5707E76A",
+            "BoxType": "Small",
+            "BulletId": "694316154eb853dd5707e76a",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "44mag_WTT_ARMORY_44_MAGNUM_XTREME_PENETRATOR_5707E76C",
+            "BoxType": "Small",
+            "BulletId": "694316154eb853dd5707e76c",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "44mag_WTT_ARMORY_44_MAGNUM_RED_TRACER_5707E76E",
+            "BoxType": "Small",
+            "BulletId": "694316154eb853dd5707e76e",
+            "BulletCount": 30
+        }
+    ],
+    "784x49": [
+        {
+            "BoxId": "784x49_WTT_CONTENTBACKPORT_PATRON_784X49_LOKT_530201B8",
+            "BoxType": "Medium",
+            "BulletId": "67c540cfb032bbdb530201b8",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "784x49_WTT_CONTENTBACKPORT_PATRON_784X49_EC036C08",
+            "BoxType": "Medium",
+            "BulletId": "67c540c3d0538d12ec036c08",
+            "BulletCount": 40
+        }
+    ],
+    "special": [
+        {
+            "BoxId": "special_WTT_CONTENTBACKPORT_DEFAULT_308_E406D978",
+            "BoxType": "Large",
+            "BulletId": "68bac6ca653ee6b1e406d978",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "special_WTT_CONTENTBACKPORT_DEFAULT_308_C800FDD6",
+            "BoxType": "Large",
+            "BulletId": "68aeed8a8906b00bc800fdd6",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "special_WTT_CONTENTBACKPORT_DEFAULT_308_1107A586",
+            "BoxType": "Large",
+            "BulletId": "68bad8376cb22acf1107a586",
+            "BulletCount": 20
+        }
+    ],
+    "58x42": [
+        {
+            "BoxId": "58x42_WTT_CONTENTBACKPORT_PATRON_58X42_DBP191_9D001E63",
+            "BoxType": "Medium",
+            "BulletId": "6a07208057b2695f9d001e63",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "58x42_WTT_CONTENTBACKPORT_PATRON_58X42_DBX95_300B2085",
+            "BoxType": "Medium",
+            "BulletId": "6a42661705016139300b2085",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "58x42_WTT_CONTENTBACKPORT_PATRON_58X42_DVC12_DD053827",
+            "BoxType": "Medium",
+            "BulletId": "6a42662fcb506840dd053827",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "58x42_WTT_CONTENTBACKPORT_PATRON_58X42_DVX12_D100AE67",
+            "BoxType": "Medium",
+            "BulletId": "6a426637ddc63098d100ae67",
+            "BulletCount": 40
+        }
+    ],
+    "65carcano": [
+        {
+            "BoxId": "65carcano_ECO_WW2_PACK_6_5X52MM_CARCANO_900D74E9",
+            "BoxType": "Medium",
+            "BulletId": "69e63d858a819d09900d74e9",
+            "BulletCount": 40
+        }
+    ],
+    "30_06": [
+        {
+            "BoxId": "30_06_ECO_WW2_PACK_30_06_SPRINGFIELD_AP_M2_2E4252E8",
+            "BoxType": "Medium",
+            "BulletId": "6a0a256686f368092e4252e8",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "30_06_ECO_WW2_PACK_30_06_SPRINGFIELD_FMJ_2E4252EA",
+            "BoxType": "Medium",
+            "BulletId": "6a0a25ee86f368092e4252ea",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "30_06_ECO_WW2_PACK_30_06_SPRINGFIELD_JHP_2E4252EC",
+            "BoxType": "Medium",
+            "BulletId": "6a0a271886f368092e4252ec",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "30_06_ECO_WW2_PACK_30_06_SPRINGFIELD_RED_TRACER_2E4252EE",
+            "BoxType": "Medium",
+            "BulletId": "6a0a27ee86f368092e4252ee",
+            "BulletCount": 40
+        }
+    ],
+    "792x33": [
+        {
+            "BoxId": "792x33_ECO_WW2_PACK_7_92X33MM_KURZ_FMJ_2A14500F",
+            "BoxType": "Medium",
+            "BulletId": "6a0b879aa02e563a2a14500f",
+            "BulletCount": 40
+        },
+        {
+            "BoxId": "792x33_ECO_WW2_PACK_7_92X33MM_KURZ_PIST_PATR_43_L_S_2A145012",
+            "BoxType": "Medium",
+            "BulletId": "6a0b88cfa02e563a2a145012",
+            "BulletCount": 40
+        }
+    ],
+    "127x55_ST130": [
+        {
+            "BoxId": "127x55_ST130_RUSSIAN_SF_PACK_12_7_55MM_STS_130PT_E5577D03",
+            "BoxType": "Medium",
+            "BulletId": "6ab04b7fb07a9b85e5577d03",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "127x55_ST130_RUSSIAN_SF_PACK_12_7_55MM_STS_130VPS_E5577D06",
+            "BoxType": "Medium",
+            "BulletId": "6ab04c9ab07a9b85e5577d06",
+            "BulletCount": 30
+        }
+    ],
+    "40sw": [
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_FMJ_9E6F54F9",
+            "BoxType": "Small",
+            "BulletId": "6851a7436b5a01959e6f54f9",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_JHP_C471BEB2",
+            "BoxType": "Small",
+            "BulletId": "6851a9c7efa6d303c471beb2",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_P_BF785F59",
+            "BoxType": "Small",
+            "BulletId": "6851ab968c52422fbf785f59",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_RED_TRACER_3BB32142",
+            "BoxType": "Small",
+            "BulletId": "6851add2caf8415c3bb32142",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_WOODSMAN_A5D76A20",
+            "BoxType": "Small",
+            "BulletId": "687b8b75fd434e69a5d76a20",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_RIP_506ED342",
+            "BoxType": "Small",
+            "BulletId": "687b8d7cfc440519506ed342",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "40sw_EUKYREECOT_40_S_W_XTREME_PENETRATOR_2CA2BE2A",
+            "BoxType": "Small",
+            "BulletId": "687b919eaaa579212ca2be2a",
+            "BulletCount": 30
+        }
+    ],
+    "10x25": [
+        {
+            "BoxId": "10x25_10MM_AUTO_FMJ_3AD8D06B",
+            "BoxType": "Small",
+            "BulletId": "e8f5463abdd2b4543ad8d06b",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "10x25_10MM_AUTO_XTP_JHP_B6310193",
+            "BoxType": "Small",
+            "BulletId": "56379d5cf94c8205b6310193",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "10x25_10MM_AUTO_XTREME_PENETRATOR_0C658DC0",
+            "BoxType": "Small",
+            "BulletId": "2cd7fe765b5c4c3d0c658dc0",
+            "BulletCount": 30
+        },
+        {
+            "BoxId": "10x25_10MM_AUTO_AP_7523CD92",
+            "BoxType": "Small",
+            "BulletId": "e3f78a76321aaa8a7523cd92",
+            "BulletCount": 30
+        }
+    ],
+    "458socom": [
+        {
+            "BoxId": "458socom_458_SOCOM_FMJ_B9BED038",
+            "BoxType": "Medium",
+            "BulletId": "8db573eed8c91a46b9bed038",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "458socom_458_SOCOM_HP_4CE64A6C",
+            "BoxType": "Medium",
+            "BulletId": "a11c63c7684f4ab34ce64a6c",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "458socom_458_SOCOM_SP_3AF86059",
+            "BoxType": "Medium",
+            "BulletId": "2aafbab46b6f3d4f3af86059",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "458socom_458_SOCOM_MFX_D3D128FC",
+            "BoxType": "Medium",
+            "BulletId": "8e786e929266b687d3d128fc",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "458socom_458_SOCOM_CONTROLLED_FRACTURING_84AA00FD",
+            "BoxType": "Medium",
+            "BulletId": "05ab1a70728b08fb84aa00fd",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "458socom_458_SOCOM_XTREME_PENETRATOR_06C380D4",
+            "BoxType": "Medium",
+            "BulletId": "c5c8f1df6359264c06c380d4",
+            "BulletCount": 20
+        }
+    ],
+    "45_70govt": [
+        {
+            "BoxId": "45_70govt_45_70_GOVT_CORE_LOKT_SP_39AAD6B0",
+            "BoxType": "Medium",
+            "BulletId": "a2706c278469074839aad6b0",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "45_70govt_45_70_GOVT_FTX_89C586B4",
+            "BoxType": "Medium",
+            "BulletId": "9d192e1e08e9cdec89c586b4",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "45_70govt_45_70_GOVT_JHP_A5666F54",
+            "BoxType": "Medium",
+            "BulletId": "b95bf5b62d684bc1a5666f54",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "45_70govt_45_70_GOVT_HARD_CAST_E299B78A",
+            "BoxType": "Medium",
+            "BulletId": "1a1ce7b91d8f4d47e299b78a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "45_70govt_45_70_GOVT_XTREME_PENETRATOR_18C66C1B",
+            "BoxType": "Medium",
+            "BulletId": "8d02a933231150ef18c66c1b",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "45_70govt_45_70_GOVT_AP_93B0A92F",
+            "BoxType": "Medium",
+            "BulletId": "4c22baa7918ff03793b0a92f",
+            "BulletCount": 20
+        }
+    ],
+    "50beowulf": [
+        {
+            "BoxId": "50beowulf_50_BEOWULF_FMJ_84471906",
+            "BoxType": "Medium",
+            "BulletId": "6643eb33e6a42c5684471906",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_HP_30DAFA7A",
+            "BoxType": "Medium",
+            "BulletId": "6642b6b15d80dec030dafa7a",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_HYDRA_SHOK_JHP_3A18DB58",
+            "BoxType": "Medium",
+            "BulletId": "6643ea180814e77a3a18db58",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_AP_217914ED",
+            "BoxType": "Medium",
+            "BulletId": "fc7c51363636fe14217914ed",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_CANISTER_C69A45D7",
+            "BoxType": "Medium",
+            "BulletId": "c12322bf716a13dac69a45d7",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_FTX_1C0B42BF",
+            "BoxType": "Medium",
+            "BulletId": "0cd973a3253f183b1c0b42bf",
+            "BulletCount": 20
+        },
+        {
+            "BoxId": "50beowulf_50_BEOWULF_XTREME_PENETRATOR_7E98E491",
+            "BoxType": "Medium",
+            "BulletId": "5472cda055fbde487e98e491",
+            "BulletCount": 20
+        }
+    ]
+}
